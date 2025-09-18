@@ -1,0 +1,20 @@
+Иконки
+    https://oblador.github.io/react-native-vector-icons/
+
+npx create-expo-app appname --template blank
+
+eas build -p android --profile preview
+eas build --platform android --profile development
+
+
+
+npm install @react-native-async-storage/async-storage@2.2.0
+npm install expo-build-properties@1.0.8
+npm install expo-status-bar@3.0.8
+npm install react@19.1.0
+npm install react-native@0.81.4
+npm install react-native-gesture-handler@2.28.0
+npm install react-native-safe-area-context@5.6.0
+npm install react-native-screens@4.16.0
+npm install react-native-svg@15.12.1
+npm install react-native-worklets@0.5.1
